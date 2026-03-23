@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\readme.md||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:readme.md||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\.ignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.ignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\README.md||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\SerialMonitorDlg.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -27,6 +31,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": ".ignore",
+              "DocumentMoniker": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\.ignore",
+              "RelativeDocumentMoniker": ".ignore",
+              "ToolTip": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\.ignore",
+              "RelativeToolTip": ".ignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-23T22:31:24.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "README.md",
               "DocumentMoniker": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\README.md",
               "RelativeDocumentMoniker": "README.md",
@@ -39,7 +56,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "SerialMonitorDlg.cpp",
               "DocumentMoniker": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\SerialMonitorDlg.cpp",
               "RelativeDocumentMoniker": "SerialMonitorDlg.cpp",
@@ -47,12 +64,11 @@
               "RelativeToolTip": "SerialMonitorDlg.cpp",
               "ViewState": "AgIAAFIBAAAAAAAAAAAAAFIBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-03-23T22:20:57.166Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T22:20:57.166Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "SerialMonitorDlg.h",
               "DocumentMoniker": "E:\\DEV\\Multi-threaded-Serial-Port-Monitor\\SerialMonitorDlg.h",
               "RelativeDocumentMoniker": "SerialMonitorDlg.h",
@@ -60,8 +76,7 @@
               "RelativeToolTip": "SerialMonitorDlg.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-03-23T22:20:34.117Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T22:20:34.117Z"
             }
           ]
         }
