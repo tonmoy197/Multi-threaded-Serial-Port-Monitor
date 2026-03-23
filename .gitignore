@@ -1,0 +1,33 @@
+# ═══════════════════════════════════════
+# .gitignore for Visual Studio / MFC
+# ═══════════════════════════════════════
+
+# Build output directories
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio user-specific files
+*.user
+*.suo
+*.aps           # Binary resource file (auto-generated from .rc)
+*.ncb
+*.sdf
+*.opensdf
+*.db
+*.opendb
+
+# Precompiled headers (rebuilt automatically)
+*.pch
+*.idb
+*.ipch
+*.pdb
+
+# VS cache/temp
+.vs/
+ipch/
+*.log
+
+# ─── DO commit these ───────────────────
+# *.h, *.cpp, *.rc, *.sln, *.vcxproj, README.md
