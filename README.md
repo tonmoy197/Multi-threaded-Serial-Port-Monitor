@@ -113,5 +113,3 @@ install PortName=COM5 PortName=COM6
 - **Win32 APIs used:** `CreateFile`, `ReadFile`, `WriteFile`, `CreateEvent`, `WaitForSingleObject`, `GetOverlappedResult`, `PostMessage`, `CancelIo`
 
 ---
-
-*Part of the Industrial Automation C++ Portfolio — Project 1 of 3*
